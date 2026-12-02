@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+data/
+*.csv
+*.csv.gz
+*.txt.gz
+Cleaned_Amazon_Food_Reviews.csv
